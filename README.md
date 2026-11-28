@@ -4,7 +4,7 @@ Um tema claro para Omarchy, com superfícies em rosa suave, texto vinho e um toq
 
 ![Apresentação do tema Lula Light](preview.png)
 
-*Prévia ilustrativa com as cores e um wallpaper do tema.*
+*Paleta e wallpaper do tema.*
 
 Conheça também a versão complementar: [Lula](https://github.com/PedroAugustoOK/omarchy-lula-theme).
 
