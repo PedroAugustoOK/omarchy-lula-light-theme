@@ -1,28 +1,51 @@
 # Lula Light
 
-A light Omarchy theme with warm rose-paper surfaces, deep wine text and a restrained red accent.
+Um tema claro para Omarchy, com superfícies em rosa suave, texto vinho e um toque de vermelho.
 
-![Lula Light theme artwork](preview.png)
+![Arte de apresentação do tema Lula Light](preview.png)
 
-Part of a pair with [Lula](https://github.com/PedroAugustoOK/omarchy-lula-theme).
+*A imagem acima é uma peça de apresentação, não uma captura da área de trabalho.*
 
-## Install
+Conheça também a versão complementar: [Lula](https://github.com/PedroAugustoOK/omarchy-lula-theme).
+
+## Instalação
+
+No terminal, execute:
 
 ```bash
 omarchy theme install https://github.com/PedroAugustoOK/omarchy-lula-light-theme
 ```
 
-This installs and applies the theme. To apply it later, run `omarchy theme set lula-light`. Use `omarchy theme bg next` to cycle through the three included wallpapers.
+O comando instala e aplica o tema. Para aplicá-lo novamente depois:
 
-## What's included
+```bash
+omarchy theme set lula-light
+```
 
-- `colors.toml` defines the palette; Omarchy generates application configurations from it.
-- `backgrounds/` contains three wallpapers.
-- `icons.theme` selects `Yaru-red`, if that icon theme is installed.
-- `unlock.png` contains artwork for compatible lock screens.
+Para alternar entre os três wallpapers incluídos:
 
-Lock-screen behavior depends on the Omarchy version: current versions may use a blurred wallpaper and not display `unlock.png`. The bundled `preview-unlock.png`, when present, illustrates an older lock-screen layout.
+```bash
+omarchy theme bg next
+```
 
-## License
+## Paleta
 
-See [LICENSE](LICENSE) for the theme.
+| Elemento | Cor |
+|---|---|
+| Fundo | `#F9F2F4` |
+| Texto | `#32161C` |
+| Destaque | `#B62A3E` |
+| Seleção | `#EFDADE` |
+
+## Arquivos e compatibilidade
+
+- `colors.toml`: paleta usada pelo Omarchy para gerar as configurações dos aplicativos.
+- `backgrounds/`: três wallpapers do tema.
+- `icons.theme`: seleciona `Yaru-red`, quando esse conjunto de ícones está instalado.
+- `unlock.png`: arte para telas de bloqueio compatíveis.
+
+A tela de bloqueio varia conforme a versão do Omarchy. Em versões que usam o wallpaper desfocado, `unlock.png` não é exibido automaticamente. A imagem `preview-unlock.png`, quando presente, mostra uma versão anterior da tela de bloqueio.
+
+## Licença
+
+O tema está disponível sob a [licença MIT](LICENSE).
